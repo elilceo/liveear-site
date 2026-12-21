@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LiveEar · Traducción en vivo sin conexión para Android</title>
+  <meta name="description" content="LiveEar traduce en vivo lo que escuchas a tu alrededor y te lo dice en tus audífonos Bluetooth. La traducción ocurre en tu teléfono, sin suscripciones ni cuentas.">
+  <meta name="theme-color" content="#0D0D0D">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230D0D0D'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23F5F5F5' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='5' fill='none' stroke='%23F5F5F5' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='1.6' fill='%23F5F5F5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="logo" href="#" aria-label="LiveEar, inicio">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="13" />
+          <circle cx="16" cy="16" r="7.5" />
+          <circle cx="16" cy="16" r="2.2" class="logo__dot" />
+        </svg>
+        <span>LiveEar</span>
+      </a>
+      <nav aria-label="Principal">
+        <ul class="nav__links">
+          <li><a href="#funciones">Funciones</a></li>
+          <li><a href="#privacidad">Privacidad</a></li>
+          <li><a href="#guia">Guía</a></li>
+          <li><a href="#descargar" class="nav__cta">Descargar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Hero -->
+    <section class="hero wrap" id="descargar">
+      <div class="hero__copy">
+        <p class="badge"><span class="badge__dot" aria-hidden="true"></span>Versión 1.0 para Android</p>
+
+        <h1 class="display">LiveEar</h1>
+
+        <p class="lede">
+          <span class="muted">Traducción en vivo siempre activa para tus audífonos Bluetooth.</span>
+          <span class="bright">La traducción ocurre en tu teléfono, sin suscripciones ni cuentas.</span>
+        </p>
+
+        <a class="cta" href="https://github.com/elilceo/liveear-site/releases/download/v1.0/LiveEar-v1.0.apk" download="LiveEar-v1.0.apk" type="application/vnd.android.package-archive">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14" /></svg>
+          Descargar para Android (v1.0)
+        </a>
+
+        <div class="caption">
+          <p>Motor de traducción sin conexión ML Kit. APK universal para Android 8.0+.</p>
+          <dl class="filemeta">
+            <div><dt>Tamaño</dt><dd>80,0 MB <span class="faint">(83.855.460 bytes)</span></dd></div>
+            <div><dt>SHA-256</dt><dd><code class="hash">4485658c84fdb42862bd309c0dff986707321d4335dd7990280282a2df9ed39f</code></dd></div>
+          </dl>
+        </div>
+
+        <hr class="rule">
+
+        <ul class="inline-links">
+          <li><a href="#guia">Pasos de instalación <span aria-hidden="true">&gt;</span></a></li>
+          <li><a href="#sin-conexion">Configuración sin conexión <span aria-hidden="true">&gt;</span></a></li>
+          <li><a href="#creditos">Créditos <span aria-hidden="true">&gt;</span></a></li>
+        </ul>
+      </div>
+
+      <!-- Phone preview -->
+      <div class="hero__device">
+        <figure class="phone" aria-label="Vista previa de LiveEar traduciendo del inglés al español">
+          <div class="phone__screen">
+            <div class="sb">
+              <span>9:41</span>
+              <span class="sb__right"><span class="sb__dot" aria-hidden="true"></span>Sin conexión</span>
+            </div>
+
+            <div class="app-head">
+              <span class="app-head__menu" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="app-head__title">LiveEar</span>
+              <span class="app-head__bt">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10-5 5V2l5 5L7 17" /></svg>
+                Bluetooth
+              </span>
+            </div>
+
+            <div class="pills" role="list">
+              <span class="pill pill--active" role="listitem">Inglés → Español</span>
+              <span class="pill" role="listitem">Español → Inglés</span>
+              <span class="pill" role="listitem">Refuerzo</span>
+            </div>
+
+            <div class="convo">
+              <p class="meta">9:41 · INGLÉS</p>
+              <p class="heard">Excuse me, where is the train platform?</p>
+              <p class="said">Disculpa, ¿dónde está el andén del tren?</p>
+
+              <p class="meta">9:42 · INGLÉS</p>
+              <p class="heard">It's down the stairs, on your left.</p>
+              <p class="said">Está bajando las escaleras, a tu izquierda.</p>
+
+              <p class="heard heard--live">The next one leaves in…</p>
+            </div>
+
+            <div class="capsule">
+              <span class="capsule__swap" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7 7h12m0 0-3-3m3 3-3 3M17 17H5m0 0 3 3m-3-3 3-3" /></svg>
+              </span>
+              <span class="capsule__text"><span class="pulse" aria-hidden="true"></span>Escuchando por Bluetooth...</span>
+              <span class="capsule__mic" aria-hidden="true"><i></i></span>
+            </div>
+          </div>
+          <figcaption class="phone__caption">Vista ilustrativa</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section wrap" id="funciones">
+      <h2 class="eyebrow">Cómo funciona</h2>
+      <p class="section__lead">Escucha con el micrófono del teléfono, traduce en el dispositivo y te habla solo en tus audífonos.</p>
+
+      <div class="cards">
+        <article class="card" id="privacidad">
+          <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg>
+          <h3>Traducción en el Dispositivo</h3>
+          <p>Una vez descargados los paquetes de idioma, ML Kit traduce en tu teléfono sin internet. LiveEar no tiene cuentas ni guarda tus conversaciones fuera del dispositivo.</p>
+          <p class="card__fine">El reconocimiento de voz lo hace el servicio de voz de tu teléfono: es totalmente sin conexión solo si tienes instalada la voz sin conexión del idioma. ML Kit puede enviar a Google datos técnicos de uso, no el contenido.</p>
+        </article>
+        <article class="card">
+          <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5" /><path d="M11 18h2" /></svg>
+          <h3>Sigue con la Pantalla Bloqueada</h3>
+          <p>Funciona en segundo plano. Se pausa si se desconectan tus audífonos y continúa al reconectarlos. Oye mejor con el teléfono a la vista, a uno o dos metros de quien habla.</p>
+        </article>
+        <article class="card">
+          <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M8.5 15.5 15.5 8.5" /></svg>
+          <h3>Cero Suscripciones</h3>
+          <p>Sin pagos mensuales, sin anuncios y sin límites de uso. Descargas el APK una vez y es tuyo.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Install guide -->
+    <section class="section wrap" id="guia">
+      <h2 class="eyebrow">Guía de instalación</h2>
+      <p class="section__lead">LiveEar se instala directamente, fuera de Google Play. Toma un par de minutos.</p>
+
+      <ol class="steps">
+        <li class="step">
+          <span class="step__num">01</span>
+          <div>
+            <h3>Descargar APK</h3>
+            <p>Desde tu teléfono Android, toca <a href="https://github.com/elilceo/liveear-site/releases/download/v1.0/LiveEar-v1.0.apk" download="LiveEar-v1.0.apk">Descargar para Android</a>. Si quieres, compara el SHA-256 del archivo con el que aparece arriba. Es una versión de prueba firmada por el desarrollador, así que Android o Play Protect pueden mostrar una advertencia.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num">02</span>
+          <div>
+            <h3>Permitir orígenes desconocidos</h3>
+            <p>Abre el archivo descargado. Si Android lo pide, ve a <strong>Ajustes → Instalar apps desconocidas</strong>, permite tu navegador o gestor de archivos y vuelve para tocar <strong>Instalar</strong>.</p>
+          </div>
+        </li>
+        <li class="step" id="sin-conexion">
+          <span class="step__num">03</span>
+          <div>
+            <h3>Descargar paquete de idioma por Wi-Fi</h3>
+            <p>Abre LiveEar, toca el menú <strong>☰</strong> y luego <strong>Descargar paquetes</strong> en <em>Paquetes de idioma sin conexión</em>. Es una sola vez por idioma (unos 30 MB cada uno); después la traducción funciona sin internet.</p>
+          </div>
+        </li>
+      </ol>
+
+      <p class="note">Consejo: para que el reconocimiento de voz también funcione sin conexión, instala la voz sin conexión del idioma en <strong>Ajustes → Reconocimiento de voz de Google → Idiomas sin conexión</strong>.</p>
+    </section>
+  </main>
+
+  <footer class="footer" id="creditos">
+    <div class="wrap footer__inner">
+      <div class="logo logo--small">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="13" />
+          <circle cx="16" cy="16" r="7.5" />
+          <circle cx="16" cy="16" r="2.2" class="logo__dot" />
+        </svg>
+        <span>LiveEar</span>
+      </div>
+      <p class="footer__credit">Creado por Eliceo A Lucero Pacheco</p>
+      <p class="footer__fine">Versión 1.0 · Android 8.0 o posterior · Traducción con Google ML Kit</p>
+    </div>
+  </footer>
+</body>
+</html>
